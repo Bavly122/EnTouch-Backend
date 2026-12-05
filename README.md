@@ -84,8 +84,8 @@ All routes are under `/api/{controller}`. Full, interactive documentation is ava
 **Requirements:** .NET 8 SDK, SQL Server (or LocalDB), FFmpeg binaries.
 
 ```bash
-git clone https://github.com/Bavly122/Sign-Language.git
-cd Sign-Language/Backend
+git clone https://github.com/Bavly122/EnTouch-Backend.git
+cd EnTouch-Backend/Backend
 ```
 
 1. Copy `EnTouch.API/appsettings.example.json` to `EnTouch.API/appsettings.json` and fill in your own values (connection string, JWT key, email, Twilio, OAuth).
